@@ -59,8 +59,8 @@ public class StatisticsService
         // 3. Högsta, lägsta och genomsnittilg temperatur
         var statsTable = new Table().Border(TableBorder.Rounded).Title("Temperatur");
         statsTable.AddColumn("[red]Högsta[/]");
-        statsTable.AddColumn("[blue]Lägsta[/]");
-        statsTable.AddColumn("[green]Medel[/]");
+        statsTable.AddColumn("[aqua]Lägsta[/]");
+        statsTable.AddColumn("[lime]Medel[/]");
         statsTable.AddRow(
             $"{measurements.Max(m => m.Temperature):0.0} °C",
             $"{measurements.Min(m => m.Temperature):0.0} °C",
